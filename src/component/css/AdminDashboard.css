@@ -1,0 +1,120 @@
+/* BASE */
+.admin-layout {
+  min-height: 100vh;
+  background: #f4f6f8;
+  padding: 24px 32px;
+  font-family: "Inter", "Poppins", sans-serif;
+}
+
+/* TOP BAR */
+.admin-topbar {
+  background: #ffffff;
+  padding: 18px 24px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.admin-topbar h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.logout-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background: #1e40af;
+}
+
+/* CARDS */
+/* CARD GRID (unchanged) */
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin-top: 32px;
+}
+
+/* NEW CARD DESIGN */
+.admin-card {
+  position: relative;
+  background: #ffffff;
+  padding: 24px 26px 24px 30px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  overflow: hidden;
+  
+}
+
+/* LEFT ACCENT BAR */
+.admin-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 100%;
+  background: #2563eb;
+  border-radius: 12px 0 0 12px;
+}
+
+/* TEXT */
+.admin-card h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.admin-card p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* HOVER EFFECT */
+.admin-card:hover {
+  transform: translateY(-4px);
+  border-color: #2563eb;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.15);
+}
+
+/* ACTIVE CLICK FEEL */
+.admin-card:active {
+  transform: translateY(-1px);
+}
+
+
+/* BACK */
+.back-link {
+  margin: 20px 0;
+  background: none;
+  border: none;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .admin-layout {
+    padding: 16px;
+  }
+
+  .admin-topbar h2 {
+    font-size: 18px;
+  }
+}
